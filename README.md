@@ -2,7 +2,7 @@
   <a href="https://oxrion.com"><img src="https://oxrion.com/brand/oxrion-logo-light.svg" alt="Oxrion" height="40"></a>
 </p>
 
-<p align="center"><strong>Oxrion lets you use and distribute your software while keeping its source code private.</strong></p>
+<p align="center"><strong>Oxrion is a PHP encoder with licensing built in: protect your PHP source code and license it to each customer.</strong></p>
 
 # Oxrion Desktop — PHP encoder and licensing app (releases)
 
