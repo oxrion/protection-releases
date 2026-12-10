@@ -4,13 +4,17 @@
 
 <p align="center"><strong>Oxrion lets you use and distribute your software while keeping its source code private.</strong></p>
 
-# Oxrion Desktop — releases
+# Oxrion Desktop — PHP encoder and licensing app (releases)
+
+**Oxrion** is a PHP encoder with licensing built in — a modern alternative to ionCube and SourceGuardian. It encrypts your PHP source code so customers can run it but not read or change it, and licenses each copy to a customer's server. [Compare Oxrion with ionCube](https://oxrion.com/compare).
 
 This repository publishes the downloads of **Oxrion Desktop**, the free app for **PHP source code protection**, and of the **Oxrion command-line tools**. The source of the apps is not published here.
 
 With Oxrion Desktop you:
 
-- **Protect** PHP files, folders or ZIP archives with your Encoder Token (from the [Oxrion Console](https://console.oxrion.com)). One protected file runs on every supported PHP version (8.1–8.5).
+- **Protect** PHP files, folders or ZIP archives. One protected file runs on every supported PHP version (8.1 and newer).
+  - **Cloud** — with a Cloud token from the [Oxrion Console](https://console.oxrion.com): free files every month, then pay per file.
+  - **Self-hosted** — one payment, unlimited files, protected on your own computer; your source never leaves it.
 - **License** your code to each customer: sign per-host licenses offline, keep a License History, email licenses and send webhooks.
 - **Recover** your original source offline with your own recovery key.
 - **Keep your keys** in the Vault, one encrypted file on your computer.
