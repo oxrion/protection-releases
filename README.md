@@ -53,7 +53,7 @@ oxrion encoder encode -in ./myplugin -out ./dist/myplugin
 
 ## Free to try, with every option
 
-Protect as many files as you like. Without an activation key they are trial files: they carry a notice, run for 30 days and aren't cached by OPcache. See [Pricing](https://oxrion.com/pricing).
+Protect as many files as you like. On the Free plan they are trial files: they carry a notice, run for 30 days and aren't cached by OPcache. Pro, bought once, removes these limits. See [Pricing](https://oxrion.com/pricing).
 
 ## Check a download
 
