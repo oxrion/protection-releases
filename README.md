@@ -13,7 +13,7 @@
   <a href="https://github.com/oxrion/protection-releases/releases/latest/download/oxrion-desktop-windows-x64.exe"><b>Windows</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/oxrion/protection-releases/releases/latest/download/oxrion-desktop-macos-universal.zip"><b>macOS</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/oxrion/protection-releases/releases/latest/download/oxrion-desktop-linux-x64"><b>Linux</b></a> &nbsp;·&nbsp;
-  <a href="https://encoder.oxrion.com"><b>Try it in your browser</b></a> &nbsp;·&nbsp;
+  <a href="https://app.oxrion.com"><b>Try it in your browser</b></a> &nbsp;·&nbsp;
   <a href="https://oxrion.com/docs/getting-started/quick-start">Docs</a>
 </p>
 
@@ -39,7 +39,7 @@ Everything runs on your own computer. Your code is never uploaded, and no accoun
 
 ## Quick start
 
-1. Download Oxrion Desktop, or open [the browser version](https://encoder.oxrion.com).
+1. Download Oxrion Desktop, or open [the browser version](https://app.oxrion.com).
 2. Choose your PHP file, folder or ZIP and press **Protect**.
 3. Install the free [Oxrion Loader](https://github.com/oxrion/loader-releases) on the server that runs the protected files.
 
